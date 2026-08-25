@@ -52,6 +52,7 @@ namespace Nyx_Appbar
         public MainWindow()
         {
             InitializeComponent();
+            if (App.TrialHint != null) Title += " \u2014 " + App.TrialHint;
             MouseRightButtonDown += MainWindow_MouseRightButtonDown;
             MouseLeave += TextBlock_MouseLeave;
 
